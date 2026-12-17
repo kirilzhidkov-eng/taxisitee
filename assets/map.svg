@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+   <pattern id="district" width="382" height="268" patternUnits="userSpaceOnUse">
+     <path stroke-width="4" d="M0 0h382v268H0zM0 60H95V0m38 0v144m0-47h127V0m0 51h122m-69 0v46h69M0 144h382m-340 0v124m52-124v85h109v39m-70-39v-85m70 85v-85m57 0v124m0-60h122m-52 0v60M0 106h133M94 229H42"/>
+     <path stroke-width="2.4" d="M52 0v60m-9 0v46m159-9V0m58 97v47m0-47h53m-219 9v38m-52 48h91m37-48v85m90-48h-57m104-37v64m-47 34h70"/>
+   </pattern>
+   <clipPath id="top"><path d="M-50 401L293 282q60-18 83-70L554-75H-50z"/></clipPath>
+   <clipPath id="right"><path d="M1070 198 745 302q-45 16-64 70L527 840h550z"/></clipPath>
+   <clipPath id="center"><path d="M-50 401L293 282q60-18 83-70L554-75h510v273L745 302q-45 16-64 70L527 840H-50z"/></clipPath>
+ </defs>
+ <g clip-path="url(#top)"><rect x="-300" y="-400" width="1800" height="1200" fill="url(#district)" transform="rotate(-19 300 200)"/></g>
+ <g clip-path="url(#right)"><rect x="200" y="-220" width="1250" height="1300" fill="url(#district)" transform="rotate(18 800 520)"/></g>
+ <g clip-path="url(#center)"><rect x="-500" y="-500" width="2000" height="1700" fill="url(#district)" transform="rotate(32 570 190)"/></g>
+ <path stroke-width="11" d="M-50 401L293 282q60-18 83-70L554-75M1070 198 745 302q-45 16-64 70L527 840M-50 133 390-20M171 333 48-40M187 840l554-880M479 52l305 183q72 46 145 22M286 290l392 244M746 302l-64-127M682 175 822-50M-5 551l349 218M626 534l415 138M900 253 734 815"/>
+ <path stroke-width="6" d="M400 167l343 213M100 210l245-84q28-10 36-25l54-100M940 243l-90-277M339 237 237-50M796 113l205-73M158 354l570 355"/>
+</svg>
